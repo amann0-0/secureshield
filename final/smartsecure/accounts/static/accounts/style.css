@@ -1,0 +1,111 @@
+/* Cybersecurity Background */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+    background-image: url('https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+/* Soft Dark Overlay (balanced) */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.4),
+        rgba(0, 0, 0, 0.5)
+    );
+
+    z-index: 0;
+}
+
+/* Glassmorphism Container */
+.container {
+    position: relative;
+    z-index: 1;
+
+    width: 360px;
+    margin: 90px auto;
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+
+    text-align: center;
+    color: white;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    border-radius: 8px;
+    border: none;
+    outline: none;
+
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+/* Placeholder */
+input::placeholder {
+    color: #ddd;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    border: none;
+    border-radius: 8px;
+
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00c6ff;
+}
+
+/* Error */
+.error {
+    color: #ff6b6b;
+    margin-top: 10px;
+}
+
+/* Links */
+a {
+    display: block;
+    margin-top: 10px;
+    color: #00c6ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

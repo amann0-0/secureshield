@@ -1,0 +1,23 @@
+{% extends 'accounts/base.html' %}
+{% block content %}
+<h2>All Activity Logs</h2>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Date</th>
+        <th>Status</th>
+        <th>IP Address</th>
+        <th>User Agent</th>
+    </tr>
+    {% for log in logs %}
+    <tr>
+        <td>{{ log.created_at }}</td>
+        <td>{{ log.status }}</td>
+        <td>{{ log.ip_address }}</td>
+        <td>{{ log.user_agent }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<p><a href="{% url 'dashboard' %}">Back to Dashboard</a></p>
+{% endblock %}
